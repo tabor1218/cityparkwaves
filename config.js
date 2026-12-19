@@ -4,24 +4,26 @@
 window.SHACK = [
   {
     title: "Radios",
+    big: true,
     tiles: [
       {
         name: "Rig Control · FT-710",
         desc: "HF rig control, audio and spots from the shack computer",
-        home: "https://nucbox-g10:3000",
-        road: "https://nucbox-g10:3000"
+        url: "https://100.117.34.112:3000"
       },
       {
         name: "Pi Radio · FTM-510",
         desc: "EchoLink, SSTV, packet and APRS on piradio",
         home: "http://192.168.1.203",
-        road: "http://piradio"
+        road: "http://piradio",
+        roadNote: "Road link works once Tailscale is on this Pi"
       },
       {
         name: "Van Radio · UV-Pro",
         desc: "Van Pi (pivan): GPS repeater switching",
         home: "http://192.168.1.102",
-        road: "http://pivan"
+        road: "http://pivan",
+        roadNote: "Road link works once Tailscale is on this Pi"
       }
     ]
   },
