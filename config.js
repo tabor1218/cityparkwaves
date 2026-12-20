@@ -9,14 +9,12 @@ window.SHACK = [
       {
         name: "Rig Control · FT-710",
         desc: "HF rig control, audio and spots from the shack computer",
-        url: "https://100.117.34.112:3000"
+        url: "https://nucbox-g10.tail293ad2.ts.net"
       },
       {
         name: "Pi Radio · FTM-510",
         desc: "EchoLink, SSTV, packet and APRS on piradio",
-        home: "http://192.168.1.203",
-        road: "http://piradio",
-        roadNote: "Road link works once Tailscale is on this Pi"
+        url: "https://piradio.tail293ad2.ts.net"
       },
       {
         name: "Van Radio · UV-Pro",
